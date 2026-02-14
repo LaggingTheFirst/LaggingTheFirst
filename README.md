@@ -1,7 +1,7 @@
 # 👋 Hi, I'm LaggingTheFirst 
 ### 🏗️ Founder & Lead Developer | Privacy Architect | Gamer
 
-I build high-utility, privacy-first software. I specialize in rapid development cycles, turning complex ideas into functional platforms in record time.
+I build software. I specialize in rapid development cycles, turning complex ideas into functional platforms in record time.
 
 ---
 
