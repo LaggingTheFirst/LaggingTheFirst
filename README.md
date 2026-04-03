@@ -14,9 +14,8 @@ I build software. I specialize in rapid development cycles, turning complex idea
 
 ### 🚀 Featured Projects
 
-| Project | Status | Description |
+ Project | Status | Description |
 | :--- | :--- | :--- |
-| **💎 Block Chats** | `Proprietary` | A Minecraft-themed social platform built for community privacy. No ID verification, just Biomes. |
 | **📂 OmNi** | `MIT Open Source` | E2EE local-network file sharing suite with Nexus and Core editions. |
 
 ---
